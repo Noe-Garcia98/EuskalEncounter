@@ -75,6 +75,7 @@ a{
     transition: background-color 0.2s ease;
 } 
 
+
 .iniciar:hover {
     background-color: #FF9B3D;
 }
