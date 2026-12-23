@@ -39,17 +39,13 @@ a{
     transition: background 0.2s, color 0.2s;
 }
 /* Formulario */
-.form{
+.form-inicio-sesion{
     margin-top: 12px;
     margin-left: 100px;
     font-size: 12px;
     color: #e5e8f0;
 }
-.singin{
-    margin-bottom: 10px;
-    border-radius: 15px;
-    background-color: #0c1e41;
-}
+
 .datos{
     color: #fff;
 }
