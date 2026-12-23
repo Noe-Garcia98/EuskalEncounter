@@ -10,14 +10,14 @@ body {
     justify-content: space-between;
     align-items: center;
 }
-.nav ul{
+.nav > ul{
     list-style: none;
     margin: 0 auto;
     padding: 0px;
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 25px;
+    gap: 100px;
 }
 #logo{
     display:flex;
@@ -25,23 +25,12 @@ body {
     margin: 10px;
 }
 /*Menu desplegable*/
-.desplegable1{
+.desplegable-nav{
     position: relative;
     display: inline-block;
     transition: background 0.2s, color 0.2s;
 }
-.desplegable2{
-    position: relative;
-    display: inline-block;
-}
-.desplegable3{
-    position:relative;
-    display: inline-block;
-}
-.desplegable4{
-    position: relative;
-    display: inline-block;
-}
+
 a{
     display: inline;
     padding: 10px 20px;
@@ -75,7 +64,6 @@ a{
     transition: background-color 0.2s ease;
 } 
 
-
 .iniciar:hover {
     background-color: #FF9B3D;
 }
@@ -86,7 +74,7 @@ a{
     position: absolute;
     top: 100%;
     left: 50%;
-    min-width: 220px;        
+    min-width: 210px;        
     background-color: #05285a;
     padding: 10px 15px;    
     margin: 0;
@@ -106,28 +94,27 @@ a{
 }
 
 /* Mostrar al pasar el ratón o al navegar con teclado */
-.desplegable1:hover .submenu,
-.desplegable2:hover .submenu,
-.desplegable3:hover .submenu,
-.desplegable4:hover .submenu {
+.desplegable-nav:hover .submenu {
   opacity: 3;
   visibility: visible;
   transform: translateX(-50%) translateY(0);
   margin-top: 10px;
   padding: 15px 15px;
-  background-color: #6587a9;
+  background-color: #031329;
 }
-.dessub a {
-    color: #ffffff !important;
+.dessub {
+    color: #ffffff;
     text-decoration: none;
-    font-size: 13px;
+    font-size: 16px;
     font-family: 'Inter', sans-serif;
     display: block;
-    white-space: nowrap;
+    padding: 8px 15px;
+    white-space: normal;
     text-align: center;
+    line-height: 1.4;
 }
 
-.dessub a:hover {
+.dessub:hover {
     color: #e65c00 !important;
 }
 
