@@ -38,8 +38,8 @@ a{
     text-decoration: none;
     transition: background 0.2s, color 0.2s;
 }
-/* Formulario */
-.form-inicio-sesion{
+/* Formulario  !!!!BORRAR SI NO HACE FALTA!!!*/
+/*.form-inicio-sesion{
     margin-top: 12px;
     margin-left: 100px;
     font-size: 12px;
@@ -61,6 +61,50 @@ a{
 } 
 
 .iniciar:hover {
+    background-color: #FF9B3D;
+}
+ */
+ 
+/*contenedor de los botones de inicio/registro*/
+.botones-inicio-registrarse {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-right: 20px;
+}
+/* Botón iniciar sesión */
+.btn-singin {
+    background-color: #05285a;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 5px;
+    padding: 10px 15px;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+/* Botón registrarse */
+.btn-registro {
+    background-color: #F58220;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+/* Efectos al pasar el ratón */
+.btn-singin:hover {
+    background-color: #031329;
+}
+
+.btn-registro:hover {
     background-color: #FF9B3D;
 }
 
@@ -111,7 +155,7 @@ a{
 }
 
 .dessub:hover {
-    color: #e65c00 !important;
+    color: #F58220 !important;
 }
 
 
